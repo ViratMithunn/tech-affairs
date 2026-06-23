@@ -1,0 +1,171 @@
+.schedule {
+  min-height: 100vh;
+  padding: 120px 8%;
+  color: white;
+  text-align: center;
+  background: transparent;
+}
+
+/* EVENT CONTENTS */
+
+.schedule h2 {
+  font-size: 4rem;
+  margin-bottom: 5rem;
+  font-weight: 800;
+
+  text-shadow:
+    0 0 20px rgba(255,255,255,0.15);
+}
+
+.schedule-container {
+  max-width: 1100px;
+  margin: auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.event-card {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+
+  padding: 2rem;
+
+  background: rgba(255,255,255,0.04);
+  backdrop-filter: blur(20px);
+
+  border: 1px solid rgba(37,99,255,0.25);
+  border-radius: 30px;
+
+  box-shadow:
+    0 0 25px rgba(37,99,255,0.12);
+
+  transition: 0.4s;
+}
+
+.event-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 0 35px rgba(37,99,255,0.25);
+}
+
+.event-date {
+  min-width: 160px;
+}
+
+.event-date h1 {
+  font-size: 4rem;
+  color: white;
+  margin: 0;
+}
+
+.event-date p {
+  color: #94a3b8;
+  margin-top: 0.5rem;
+}
+
+.divider {
+  width: 3px;
+  height: 120px;
+
+  background: #2563ff;
+
+  box-shadow:
+    0 0 15px rgba(37,99,255,0.8);
+}
+
+.event-content {
+  text-align: left;
+  flex: 1;
+}
+
+.event-title {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+
+  color: white;
+}
+
+.event-title svg {
+  color: #2563ff;
+  font-size: 1.5rem;
+}
+
+.event-title h3 {
+  margin: 0;
+  font-size: 1.7rem;
+}
+
+.event-content p {
+  color: #cbd5e1;
+  margin: 1rem 0;
+  line-height: 1.7;
+}
+
+.event-content span {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+
+  color: #2563ff;
+  font-weight: 600;
+}
+
+.event-content span svg {
+  font-size: 0.9rem;
+}
+
+/* LIGHT MODE */
+
+body.light-mode .event-card {
+  background: rgba(255,255,255,0.65);
+
+  border: 1px solid rgba(37,99,255,0.12);
+
+  box-shadow:
+    0 10px 35px rgba(37,99,255,0.08);
+}
+
+body.light-mode .schedule h2 {
+  color: black;
+}
+
+body.light-mode .event-date h1,
+body.light-mode .event-title h3 {
+  color: black;
+}
+
+body.light-mode .event-content p {
+  color: #475569;
+}
+
+/* MEDIA QUERY */
+
+@media (max-width: 900px) {
+  .event-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .divider {
+    width: 100%;
+    height: 2px;
+  }
+
+  .event-content {
+    text-align: center;
+  }
+
+  .event-title,
+  .event-content span {
+    justify-content: center;
+  }
+
+  .schedule h2 {
+    font-size: 3rem;
+  }
+}

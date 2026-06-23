@@ -1,0 +1,198 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #000;
+  transition: all 0.5s ease;
+}
+
+body.light-mode {
+  background: #ffffff;
+}
+
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #000814;
+}
+
+
+/* MAIN BACKGROUND */
+
+
+.app {
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+  isolation: isolate;
+
+  background:
+    radial-gradient(
+      circle at bottom,
+      rgba(37, 99, 255, 1) 0%,
+      rgba(37, 99, 255, 0.65) 18%,
+      rgba(2, 6, 23, 0.95) 45%,
+      #000814 70%
+    ),
+    linear-gradient(
+      to bottom,
+      #01030d,
+      #000814
+    );
+}
+
+
+/* DARK MODE STARS */
+
+
+.app::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+  background-image:
+    radial-gradient(white 1px, transparent 1px),
+    radial-gradient(white 1px, transparent 1px),
+    radial-gradient(white 1px, transparent 1px);
+
+  background-size:
+    200px 200px,
+    250px 250px,
+    300px 300px;
+
+  background-position:
+    0 0,
+    40px 70px,
+    130px 20px;
+
+  opacity: 0.6;
+}
+
+/* DARK MODE */
+
+
+.app::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+  background:
+    repeating-linear-gradient(
+      30deg,
+      transparent,
+      transparent 120px,
+      rgba(37, 99, 255, 0.12) 121px,
+      transparent 122px
+    ),
+    repeating-linear-gradient(
+      -30deg,
+      transparent,
+      transparent 150px,
+      rgba(37, 99, 255, 0.08) 151px,
+      transparent 152px
+    );
+
+  opacity: 0.4;
+}
+
+
+/* LIGHT MODE */
+
+
+body.light-mode .app {
+  background:
+    /* Top glow */
+    radial-gradient(
+      circle at top,
+      rgba(37, 99, 255, 0.18) 0%,
+      rgba(37, 99, 255, 0.08) 20%,
+      transparent 45%
+    ),
+
+    /* Left glow */
+    radial-gradient(
+      circle at left center,
+      rgba(37, 99, 255, 0.12),
+      transparent 40%
+    ),
+
+    /* Right glow */
+    radial-gradient(
+      circle at right center,
+      rgba(37, 99, 255, 0.12),
+      transparent 40%
+    ),
+
+    /* Bottom glow */
+    radial-gradient(
+      circle at bottom,
+      rgba(37, 99, 255, 0.18),
+      transparent 45%
+    ),
+
+    linear-gradient(
+      to bottom,
+      #ffffff,
+      #f8fafc
+    );
+}
+
+/* Blue Nodes */
+
+body.light-mode .app::before {
+  background-image:
+    radial-gradient(
+      rgba(37, 99, 255, 0.4) 3px,
+      transparent 3px
+    );
+
+  background-size: 320px 320px;
+  background-position: 50px 70px;
+  opacity: 0.3;
+}
+
+/* Faint Grid */
+
+body.light-mode .app::after {
+  background-image:
+    linear-gradient(
+      rgba(37, 99, 255, 0.03) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(37, 99, 255, 0.03) 1px,
+      transparent 1px
+    );
+
+  background-size: 90px 90px;
+  opacity: 0.7;
+}
+
+
+
+.hero,
+.countdown,
+.schedule,
+.registration,
+.footer {
+  position: relative;
+  z-index: 1;
+  background: transparent !important;
+}

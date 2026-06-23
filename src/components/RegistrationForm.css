@@ -1,0 +1,144 @@
+.registration {
+  min-height: 100vh;
+  padding: 120px 8%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background: transparent;
+}
+
+/* MAIN CONTENTS */
+.registration h2 {
+  color: white;
+  font-size: 4rem;
+  margin-bottom: 4rem;
+}
+
+.registration form {
+  width: 100%;
+  max-width: 700px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+
+  padding: 3rem;
+
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+
+  border: 1px solid rgba(37, 99, 255, 0.2);
+  border-radius: 30px;
+
+  box-shadow:
+    0 0 25px rgba(37, 99, 255, 0.15);
+}
+
+.registration input,
+.registration select {
+  padding: 18px 22px;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  border: 1px solid rgba(37, 99, 255, 0.2);
+  border-radius: 15px;
+
+  color: white;
+  font-size: 1rem;
+  outline: none;
+}
+
+.registration input::placeholder {
+  color: #94a3b8;
+}
+
+.registration input:focus,
+.registration select:focus {
+  border-color: #2563ff;
+
+  box-shadow:
+    0 0 15px rgba(37, 99, 255, 0.3);
+}
+
+.registration button {
+  margin-top: 1rem;
+
+  padding: 18px;
+
+  border: none;
+  border-radius: 50px;
+
+  background: #2563ff;
+  color: white;
+
+  font-size: 1.1rem;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.registration button:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 0 30px rgba(37, 99, 255, 0.5);
+}
+
+.success-popup {
+  margin-top: 2rem;
+
+  background: rgba(171, 193, 249, 0.15);
+
+  border: 1px solid rgba(37, 99, 255, 0.3);
+  border-radius: 20px;
+
+  padding: 1rem 2rem;
+
+  color: white;
+
+  backdrop-filter: blur(20px);
+}
+
+/* LIGHT MODE */
+
+body.light-mode .registration h2 {
+  color: black;
+}
+
+body.light-mode .registration form {
+  background: rgba(255, 255, 255, 0.65);
+
+  border: 1px solid rgba(37, 99, 255, 0.12);
+}
+
+body.light-mode .registration input,
+body.light-mode .registration select {
+  background: rgba(255, 255, 255, 0.8);
+
+  color: black;
+}
+
+body.light-mode .registration input::placeholder {
+  color: #64748b;
+}
+
+body.light-mode .success-popup {
+  color: black;
+}
+
+/* MEDIA QUERY */
+
+@media (max-width: 700px) {
+  .registration h2 {
+    font-size: 3rem;
+  }
+
+  .registration form {
+    padding: 2rem;
+  }
+}
